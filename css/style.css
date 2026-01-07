@@ -1,0 +1,288 @@
+:root {
+  --primary: rgb(148, 21, 21, 0.8);
+  --bg: #f3eee8;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #010101;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2%;
+  background-color: rgba(148, 21, 21, 0.8);
+  border-bottom: 1px solid #1f1206;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.navbar .navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.navbar .navbar-logo span {
+  color: #e7e4da;
+
+  font-weight: 700;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25),
+    -2px -2px 6px rgba(0, 0, 0, 0.15);
+  background-color: rgba(148, 21, 21, 0.8);
+}
+.navbar .navbar-nav a {
+  color: #fff;
+  display: inline-block;
+  font-size: 0.9rem;
+  margin: 0 0.3rem;
+}
+.navbar .navbar-nav a:hover {
+  color: #010101;
+}
+.navbar .navbar-nav a::after {
+  content: "";
+  display: block;
+  padding-bottom: 0.5rem;
+  border-bottom: 0.1rem solid #010101;
+  transform: scaleX(0);
+  transition: 0.2s linear;
+}
+.navbar .navbar-nav a:hover::after {
+  transform: scaleX(0.5);
+}
+.navbar .navbar-extra a {
+  color: #fff;
+  margin: 0 0.4rem;
+}
+.navbar .navbar-extra a:hover {
+  color: var(--primary);
+}
+
+#Senarai {
+  display: none;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-image: url("../img/header bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* page 2 */
+
+.hero2 .c2 {
+  padding: 3rem 4% 1.4rem;
+}
+
+.c2 h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.hero2 .c2 span {
+  color: var(--primary);
+}
+
+.sejarah {
+  text-align: justify;
+  text-align-last: center;
+  width: 100%;
+  max-width: none;
+  margin-bottom: 1rem;
+}
+
+.sejarah .p1 p {
+  margin-bottom: 1rem;
+}
+
+.sejarah .p2 p {
+  margin-bottom: 1rem;
+}
+
+/* LOKASI */
+.lokasi {
+  padding: 6rem 7% 1.4rem;
+}
+
+.lokasi h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.8rem;
+}
+
+.lokasi h2 span {
+  color: var(--primary);
+}
+
+.lokasi p {
+  text-align: center;
+  max-width: 30rem;
+  margin: auto;
+  font-weight: 100;
+  line-height: 1.6;
+}
+
+.lokasi .row {
+  display: flex;
+  margin-top: 2rem;
+  background-color: #22160c;
+}
+
+.lokasi .row .map {
+  flex: 1 1 45rem;
+  width: 100%;
+  object-fit: cover;
+}
+
+.lokasi .row form {
+  flex: 1 1 45rem;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.lokasi .row form .input-group {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+  background-color: #010101;
+  border: 1px solid #f3eee8;
+  padding-left: 2rem;
+}
+.lokasi .row form .input-group input {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.7rem;
+  background: none;
+  color: #fff;
+}
+
+.lokasi .row form .btn {
+  margin-top: 1rem;
+  display: inline-block;
+  padding: 1rem 3rem;
+  font-size: 1.2rem;
+  background-color: rgba(148, 21, 21, 0.8);
+  border: 1px solid #0a0703;
+  color: #f3eee8;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background-color: rgba(148, 21, 21, 0.8);
+  text-align: center;
+  padding: 1rem 0 2rem;
+  margin-top: 3rem;
+}
+
+footer .social {
+  padding: 1rem 0;
+}
+
+footer .social a {
+  color: #f3eee8;
+  margin: 1rem;
+}
+footer .social a:hover,
+footer .link a:hover {
+  color: #010101;
+}
+footer .link {
+  margin-bottom: 1.2rem;
+}
+
+footer .link a {
+  color: #f3eee8;
+  padding: 0.7rem 1rem;
+}
+
+footer .credit {
+  font-size: 0.8rem;
+}
+
+footer .credit a {
+  color: #010101;
+  font-weight: 700;
+}
+/* Media Quaries */
+
+/* Laptop */
+@media (max-width: 1024px) {
+  html {
+    font-size: 62.5%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  html {
+    font-size: 60%;
+  }
+
+  #Senarai {
+    display: inline-block;
+  }
+
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 100%;
+    right: -100%;
+    background-color: #fff;
+    width: 30rem;
+    height: 100vh;
+    transition: 0.3s;
+  }
+
+  .navbar .navbar-nav.active {
+    right: 0;
+  }
+  .navbar .navbar-nav a {
+    color: #010101;
+    display: block;
+    margin: 1.5rem;
+    padding: 0.5rem;
+    font-size: 1.6rem;
+  }
+  .navbar .navbar-nav a::after {
+    transform-origin: 0 0;
+  }
+
+  .navbar .navbar-nav a:hover::after {
+    transform: scaleX(0.2);
+  }
+  .lokasi .row {
+    flex-wrap: wrap;
+  }
+  .lokasi .row .map {
+    height: 30rem;
+  }
+}
+
+/* Mobile Phone */
+@media (max-width: 600px) {
+  html {
+    font-size: 55%;
+  }
+}
